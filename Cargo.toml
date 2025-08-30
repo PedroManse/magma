@@ -1,0 +1,11 @@
+[package]
+name = "magma"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+jsonpath-rust = "1.0.4"
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.143"
+sqlx = { version = "0.8.6", features = ["postgres"] }
+tokio = { version = "1.47.1", features = ["rt"] }
